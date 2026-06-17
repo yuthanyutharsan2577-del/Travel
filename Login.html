@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .login_form{
+            margin: 100px;
+            background-color: transparent;
+            width: 400px;
+            height: 550px;
+            border-radius: 20px;
+            border: 2px solid rgb(250, 225, 0);
+            background-color: transparent;
+            background-image: url("mountain.jpg");
+            background-size: 1600px 800px;
+        }
+        .mail{
+             width: 300px;
+            height: 30px;
+            background-color: transparent;
+            border: none;
+            color: white;
+            border-bottom: 2px solid rgb(255, 255, 255);
+        }
+        *:focus{
+            outline: none;
+        }
+        .password{
+            width: 300px;
+            background-color: transparent;
+            border: none;
+            border-bottom: 2px solid rgb(255, 255, 255);
+            width: 300px;
+            height: 30px;
+        }
+        .login{
+            width: 300px;
+            height: 40px;
+            border-radius: 20px;
+            background-color: rgb(207, 231, 72);
+            border: 1px solid rgb(0, 132, 255);
+            color: rgb(2, 71, 137);
+            font-size: 15px;
+        }
+        .login:hover{
+            background-color: rgb(241, 232, 49);
+            color: white;
+            cursor: pointer;
+            color: rgb(2, 71, 137);
+            border: 1px solid rgb(169, 169, 169);
+            transform: scale(1.1);
+            transition: 0.2s;
+        }
+        .login_here{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            font-weight: bold;
+            position: relative;
+            top: 20px;
+            color: rgb(244, 222, 19);
+        }
+        .sing_up{
+            color: rgb(3, 77, 146);
+            text-decoration: none;
+            font-family:sans-serif;
+        }
+        .sing_up:hover{
+            color: rgb(0, 132, 255);
+        }
+        label{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            background-image: url("Mountain.jpg");
+            background-size: 1600px 800px;  
+        }
+        ::placeholder{
+            color: rgb(173, 172, 172);
+        }
+        .back{
+            width: 30px;
+            height: 30px;
+            position:relative;
+            top: 25px;
+            right:85px;
+        }
+        .back:hover{
+            transform: scale(1.2);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <div class="login_form">
+            <a href="Login Form.html"><img src="back-button.png" alt="" class="back" ></a>
+            <label class="login_here"> Login Here </label>
+                <br><br><br><br><br>
+            <div>
+                <input type="text" placeholder="Enter Your Mail" class="mail"> 
+                <br> <br>
+                <input type="text" placeholder="Enter Your Password" class="password">
+                    <br> <br>
+                <input type="button" value="Login" class="login">
+                <br> <br>
+                <label> Don't have account</label> 
+                <br> 
+                <label><a href=""  class="sing_up"> Sign up</a> here</label>
+                <br><br>
+                <label> Login with</label>
+            </div>
+        </div>
+    </center>
+</body>
+</html>

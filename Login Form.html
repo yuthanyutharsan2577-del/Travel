@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        h1,ul,li{
+            display: inline;
+        }
+        .Option{
+            margin-left: 40%;
+        }
+        li{
+            padding: 20px;
+        }
+        body{
+            background-image:url(Mountain.jpg);
+            background-size: 1600px 800px;
+        }
+        .Travel{
+            font-family: sans-serif;
+            color: rgb(255, 212, 23);
+        }
+        .Option{
+            font-family: sans-serif;
+            font-weight: bold;
+            color: white;
+        }
+        .textbox{
+            width: 150px;
+            height: 20px;
+            border:1px solid rgb(250, 225, 0);
+            background-color: transparent;
+            outline: none;
+            border-top-left-radius: 5px;
+            border-bottom-left-radius: 5px;
+        }
+        .button{
+            width: 70px;
+            height: 24.8px;
+            border:1px solid rgb(250, 225, 0);
+            background-color:rgb(250, 225, 0) ;
+            position: absolute; 
+            top:20px;
+            left: 1388px;
+            border-top-right-radius: 5px;
+            border-bottom-right-radius: 5px;
+        }
+        div{
+            margin: 100px;
+        }
+        .paragraph{
+            margin-right: 500px;
+            font-family:Arial, Helvetica, sans-serif;
+            color: white;
+            word-spacing: 1px;
+            font-size: 20px;
+        }
+        span{
+            color: rgb(55, 255, 58);
+            font-family: sans-serif;
+        }
+        .heading{
+            color: white;
+            font-size: 100px;
+        }
+        .join_button{
+            width: 150px;
+            height: 50px;
+            font-family:sans-serif;
+            font-size: 20px;
+            background-color: rgb(250, 225, 0);
+            border-radius: 5px;
+            border: none;
+        }
+        .join_button:hover{
+            background-color: transparent;
+            color:rgb(255, 255, 255) ;
+            border: 2px solid rgb(250, 225, 0);
+            transform:scale(1.1);
+            transition: 0.2s;  
+        }
+        .login_button{
+            width: 150px;
+            height: 50px;
+            font-family:sans-serif;
+            font-size: 20px;
+            background-color: transparent;
+            color:rgb(250, 225, 0) ;
+            border-radius: 5px;
+            border: 2px solid rgb(250, 225, 0);
+            position: relative;
+            left: 20px;
+        }
+        .login_button:hover{
+            background-color: rgb(250, 225, 0);
+            color: black;
+            transform:scale(1.1);
+            transition: 0.2s;
+        }
+        .button:hover{
+            background-color: transparent;
+            color: white;
+            border:1px solid rgb(250, 225, 0);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1 class="Travel">Travel.</h1>
+        <ul class="Option">
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Blog</li>
+            <li>Contact</li>
+        </ul>
+        <input type="text" type ="button" class="textbox"> <input type="button" value="Search..." class="button">
+    </nav>
+    <div>
+        <h1 class="heading">Welcome to our <br>
+        <span>Travel</span> </h1>
+        <p class="paragraph">Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum fugit ab eaque magnam in animi sit voluptate provident totam iste est accusamus cumque architecto nemo, ullam nostrum ea rem ex optio suscipit beatae! Facilis vel eaque ad, vitae quaerat optio praesentium cupiditate accusantium, consequuntur adipisci, deleniti possimus pariatur aut veniam!</p>
+        <input type="button" value="Join Us" class="join_button"> 
+        <a href="http://127.0.0.1:5500/Login.html" target="_blank"><input type="button" value="Login" class="login_button"></a>
+    </div>
+</body>
+</html>
